@@ -1,10 +1,10 @@
 class CrossStream < Formula
   desc "An event stream store for personal, local-first use, specializing in event sourcing."
   homepage "https://github.com/cablehead/xs"
-  url "https://github.com/cablehead/xs/releases/download/v0.16.0/cross-stream-v0.16.0-macos.tar.gz"
-  sha256 "4bb6248c5bf5dd16038a6e277b35c55ddecadc669240796724921df16591ca2d"
+  url "https://github.com/cablehead/xs/releases/download/v0.16.1/cross-stream-v0.16.1-macos.tar.gz"
+  sha256 "f5e9056fd439874ebe942250fb647938c66a755c2dd564c7efbbecfd7cd1022b"
   license "MIT"
-  version "0.16.0"
+  version "0.16.1"
 
   def install
     bin.install "xs"
